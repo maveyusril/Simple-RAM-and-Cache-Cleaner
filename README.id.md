@@ -8,6 +8,26 @@ Module Magisk / KernelSU sederhana untuk membersihkan RAM dan cache aplikasi, de
 
 Author: **MaveYusril**
 
+## Tangkapan layar
+
+<p align="center"><img src="screenshots/01-module-manager.png" width="520" alt="Module di manager root"><br><sub>Module di manager root</sub></p>
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/02-ram-device-info.png" width="230" alt="Penggunaan RAM dan informasi perangkat"><br><sub>Penggunaan RAM dan informasi perangkat</sub></td>
+    <td align="center"><img src="screenshots/03-clean-actions.png" width="230" alt="Kill Apps, Kill & Force Stop Apps, dan Clear Apps Cache"><br><sub>Kill Apps, Kill & Force Stop Apps, dan Clear Apps Cache</sub></td>
+    <td align="center"><img src="screenshots/04-render-engine-options.png" width="230" alt="Render engine dan opsi"><br><sub>Render engine dan opsi</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/05-whitelist.png" width="230" alt="Whitelist"><br><sub>Whitelist</sub></td>
+    <td align="center"><img src="screenshots/06-force-stop-confirm.png" width="230" alt="Konfirmasi force stop"><br><sub>Konfirmasi force stop</sub></td>
+    <td align="center"><img src="screenshots/07-result-force-stop.png" width="230" alt="Hasil setelah Kill & Force Stop"><br><sub>Hasil setelah Kill & Force Stop</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/08-result-clear-cache.png" width="230" alt="Hasil setelah Clear Apps Cache"><br><sub>Hasil setelah Clear Apps Cache</sub></td>
+  </tr>
+</table>
+
 ## Fitur
 
 - **Kill Apps**: aplikasi dihentikan sementara, tetapi dapat berjalan lagi nanti.

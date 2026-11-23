@@ -8,6 +8,26 @@ A simple Magisk / KernelSU module that cleans your RAM and app cache, with a Mat
 
 Author: **MaveYusril**
 
+## Screenshots
+
+<p align="center"><img src="screenshots/01-module-manager.png" width="520" alt="Module in the root manager"><br><sub>Module in the root manager</sub></p>
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/02-ram-device-info.png" width="230" alt="RAM usage and device information"><br><sub>RAM usage and device information</sub></td>
+    <td align="center"><img src="screenshots/03-clean-actions.png" width="230" alt="Kill Apps, Kill & Force Stop Apps and Clear Apps Cache"><br><sub>Kill Apps, Kill & Force Stop Apps and Clear Apps Cache</sub></td>
+    <td align="center"><img src="screenshots/04-render-engine-options.png" width="230" alt="Render engine and options"><br><sub>Render engine and options</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/05-whitelist.png" width="230" alt="Whitelist"><br><sub>Whitelist</sub></td>
+    <td align="center"><img src="screenshots/06-force-stop-confirm.png" width="230" alt="Force stop confirmation"><br><sub>Force stop confirmation</sub></td>
+    <td align="center"><img src="screenshots/07-result-force-stop.png" width="230" alt="Result after Kill & Force Stop"><br><sub>Result after Kill & Force Stop</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/08-result-clear-cache.png" width="230" alt="Result after Clear Apps Cache"><br><sub>Result after Clear Apps Cache</sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Kill Apps**: apps are temporarily stopped, but they can run again later.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Freeform (pop-up) window support for GameSpace Floating Window.
+     Android reads this at boot, so a reboot after flashing is required. -->
+<permissions>
+    <feature name="android.software.freeform_window_management" />
+</permissions>

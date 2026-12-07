@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 red scheme (dark) -->
+    <color name="md_primary">#FFFFB3B1</color>
+    <color name="md_on_primary">#FF680010</color>
+    <color name="md_primary_container">#FF930020</color>
+    <color name="md_on_primary_container">#FFFFDAD8</color>
+    <color name="md_secondary">#FFE7BDB9</color>
+    <color name="md_on_secondary">#FF442926</color>
+    <color name="md_secondary_container">#FF5D3F3C</color>
+    <color name="md_on_secondary_container">#FFFFDAD7</color>
+    <color name="md_tertiary">#FFDEC38C</color>
+    <color name="md_on_tertiary">#FF3E2E04</color>
+    <color name="md_tertiary_container">#FF574419</color>
+    <color name="md_on_tertiary_container">#FFFBDFA6</color>
+    <color name="md_error">#FFFFB4AB</color>
+    <color name="md_on_error">#FF690005</color>
+    <color name="md_error_container">#FF93000A</color>
+    <color name="md_on_error_container">#FFFFDAD6</color>
+    <color name="md_background">#FF1A1111</color>
+    <color name="md_on_background">#FFF1DEDC</color>
+    <color name="md_surface">#FF1A1111</color>
+    <color name="md_on_surface">#FFF1DEDC</color>
+    <color name="md_surface_variant">#FF534342</color>
+    <color name="md_on_surface_variant">#FFD8C2BF</color>
+    <color name="md_outline">#FFA08C8A</color>
+    <color name="md_outline_variant">#FF534342</color>
+    <color name="md_surface_container_low">#FF231919</color>
+    <color name="md_surface_container">#FF271D1C</color>
+    <color name="md_surface_container_high">#FF322827</color>
+    <color name="md_surface_container_highest">#FF3D3231</color>
+
+    <!-- Liquid Glass theme (dark) -->
+    <color name="gs_glass_primary">#FF0A84FF</color>
+    <color name="gs_glass_on_primary">#FFFFFFFF</color>
+    <color name="gs_glass_primary_container">#FF12315C</color>
+    <color name="gs_glass_on_primary_container">#FFD6E8FF</color>
+    <color name="gs_glass_secondary">#FFAEB9D1</color>
+    <color name="gs_glass_secondary_container">#FF2A3345</color>
+    <color name="gs_glass_on_secondary_container">#FFDCE3F5</color>
+    <color name="gs_glass_surface">#FF0E1220</color>
+    <color name="gs_glass_on_surface">#FFECEFF8</color>
+    <color name="gs_glass_surface_variant">#FF2A3042</color>
+    <color name="gs_glass_on_surface_variant">#FFB4BBCC</color>
+    <color name="gs_glass_outline">#FF8890A3</color>
+    <color name="gs_glass_outline_variant">#FF3A4157</color>
+    <color name="gs_glass_container_low">#FF141A2B</color>
+    <color name="gs_glass_container">#FF1A2033</color>
+    <color name="gs_glass_container_high">#FF232A3F</color>
+    <color name="gs_glass_container_highest">#FF2D354B</color>
+</resources>

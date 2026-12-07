@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AMOLED: pure black surfaces in dark mode -->
+    <style name="Theme.GameSpace.Amoled" parent="Theme.GameSpace">
+        <item name="android:colorBackground">#FF000000</item>
+        <item name="colorSurface">#FF000000</item>
+        <item name="colorSurfaceContainerLow">#FF0A0A0A</item>
+        <item name="colorSurfaceContainer">#FF101010</item>
+        <item name="colorSurfaceContainerHigh">#FF161616</item>
+        <item name="colorSurfaceContainerHighest">#FF1C1C1C</item>
+    </style>
+
+    <style name="Theme.GameSpace.TransAmoled" parent="Theme.GameSpace.Trans">
+        <item name="android:colorBackground">#FF000000</item>
+        <item name="colorSurface">#FF000000</item>
+        <item name="colorSurfaceContainerLow">#FF0A0A0A</item>
+        <item name="colorSurfaceContainer">#FF101010</item>
+        <item name="colorSurfaceContainerHigh">#FF161616</item>
+        <item name="colorSurfaceContainerHighest">#FF1C1C1C</item>
+    </style>
+</resources>

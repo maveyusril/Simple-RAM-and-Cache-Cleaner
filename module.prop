@@ -1,7 +1,0 @@
-id=simple_ram_cleaner
-name=Simple Ram and Cache Cleaner
-version=v1.3.2
-versionCode=7
-author=MaveYusril
-description=An simple way to Clean your RAM, Cache and Switch the Render Engine, with a Material Design 3 WebUI, Device Info, Multi-Language and an App Whitelist. [Use this module before your gaming session to gain more FPS].
-updateJson=https://raw.githubusercontent.com/maveyusril/Simple-RAM-and-Cache-Cleaner/main/update.json
